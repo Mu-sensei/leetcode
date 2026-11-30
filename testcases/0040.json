@@ -1,0 +1,50 @@
+{
+  "pid": 40,
+  "slug": "combination-sum-ii",
+  "title": "组合总和 II",
+  "method": "combinationSum2",
+  "mode": "plain",
+  "in_mode": "plain",
+  "out_mode": "plain",
+  "params": [
+    {
+      "name": "candidates",
+      "type": "integer[]"
+    },
+    {
+      "name": "target",
+      "type": "integer"
+    }
+  ],
+  "return_type": "list<list<integer>>",
+  "cases": [
+    {
+      "input": [
+        [
+          10,
+          1,
+          2,
+          7,
+          6,
+          1,
+          5
+        ],
+        8
+      ],
+      "output": "["
+    },
+    {
+      "input": [
+        [
+          2,
+          5,
+          2,
+          1,
+          2
+        ],
+        5
+      ],
+      "output": "["
+    }
+  ]
+}

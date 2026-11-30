@@ -1,0 +1,68 @@
+{
+  "pid": 49,
+  "slug": "group-anagrams",
+  "title": "字母异位词分组",
+  "method": "groupAnagrams",
+  "mode": "plain",
+  "in_mode": "plain",
+  "out_mode": "plain",
+  "params": [
+    {
+      "name": "strs",
+      "type": "string[]"
+    }
+  ],
+  "return_type": "list<list<string>>",
+  "cases": [
+    {
+      "input": [
+        [
+          "eat",
+          "tea",
+          "tan",
+          "ate",
+          "nat",
+          "bat"
+        ]
+      ],
+      "output": [
+        [
+          "bat"
+        ],
+        [
+          "nat",
+          "tan"
+        ],
+        [
+          "ate",
+          "eat",
+          "tea"
+        ]
+      ]
+    },
+    {
+      "input": [
+        [
+          ""
+        ]
+      ],
+      "output": [
+        [
+          ""
+        ]
+      ]
+    },
+    {
+      "input": [
+        [
+          "a"
+        ]
+      ],
+      "output": [
+        [
+          "a"
+        ]
+      ]
+    }
+  ]
+}

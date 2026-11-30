@@ -1,0 +1,36 @@
+{
+  "pid": 43,
+  "slug": "multiply-strings",
+  "title": "字符串相乘",
+  "method": "multiply",
+  "mode": "plain",
+  "in_mode": "plain",
+  "out_mode": "plain",
+  "params": [
+    {
+      "name": "num1",
+      "type": "string"
+    },
+    {
+      "name": "num2",
+      "type": "string"
+    }
+  ],
+  "return_type": "string",
+  "cases": [
+    {
+      "input": [
+        "2",
+        "3"
+      ],
+      "output": "6"
+    },
+    {
+      "input": [
+        "123",
+        "456"
+      ],
+      "output": "56088"
+    }
+  ]
+}

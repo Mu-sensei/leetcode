@@ -1,0 +1,42 @@
+{
+  "pid": 45,
+  "slug": "jump-game-ii",
+  "title": "跳跃游戏 II",
+  "method": "jump",
+  "mode": "plain",
+  "in_mode": "plain",
+  "out_mode": "plain",
+  "params": [
+    {
+      "name": "nums",
+      "type": "integer[]"
+    }
+  ],
+  "return_type": "integer",
+  "cases": [
+    {
+      "input": [
+        [
+          2,
+          3,
+          1,
+          1,
+          4
+        ]
+      ],
+      "output": 2
+    },
+    {
+      "input": [
+        [
+          2,
+          3,
+          0,
+          1,
+          4
+        ]
+      ],
+      "output": 2
+    }
+  ]
+}
