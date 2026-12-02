@@ -1,0 +1,48 @@
+{
+  "pid": 71,
+  "slug": "simplify-path",
+  "title": "简化路径",
+  "method": "simplifyPath",
+  "mode": "plain",
+  "in_mode": "plain",
+  "out_mode": "plain",
+  "params": [
+    {
+      "name": "path",
+      "type": "string"
+    }
+  ],
+  "return_type": "string",
+  "cases": [
+    {
+      "input": [
+        "/home/"
+      ],
+      "output": "/home"
+    },
+    {
+      "input": [
+        "/home//foo/"
+      ],
+      "output": "/home/foo"
+    },
+    {
+      "input": [
+        "/home/user/Documents/../Pictures"
+      ],
+      "output": "/home/user/Pictures"
+    },
+    {
+      "input": [
+        "/../"
+      ],
+      "output": "/"
+    },
+    {
+      "input": [
+        "/.../a/../b/c/../d/./"
+      ],
+      "output": "/.../b/d"
+    }
+  ]
+}

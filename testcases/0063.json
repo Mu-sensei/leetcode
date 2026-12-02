@@ -1,0 +1,55 @@
+{
+  "pid": 63,
+  "slug": "unique-paths-ii",
+  "title": "不同路径 II",
+  "method": "uniquePathsWithObstacles",
+  "mode": "plain",
+  "in_mode": "plain",
+  "out_mode": "plain",
+  "params": [
+    {
+      "name": "obstacleGrid",
+      "type": "integer[][]"
+    }
+  ],
+  "return_type": "integer",
+  "cases": [
+    {
+      "input": [
+        [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ],
+      "output": 2
+    },
+    {
+      "input": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ],
+      "output": 1
+    }
+  ]
+}

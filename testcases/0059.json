@@ -1,0 +1,50 @@
+{
+  "pid": 59,
+  "slug": "spiral-matrix-ii",
+  "title": "螺旋矩阵 II",
+  "method": "generateMatrix",
+  "mode": "plain",
+  "in_mode": "plain",
+  "out_mode": "plain",
+  "params": [
+    {
+      "name": "n",
+      "type": "integer"
+    }
+  ],
+  "return_type": "integer[][]",
+  "cases": [
+    {
+      "input": [
+        3
+      ],
+      "output": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          8,
+          9,
+          4
+        ],
+        [
+          7,
+          6,
+          5
+        ]
+      ]
+    },
+    {
+      "input": [
+        1
+      ],
+      "output": [
+        [
+          1
+        ]
+      ]
+    }
+  ]
+}

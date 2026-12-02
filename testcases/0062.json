@@ -1,0 +1,36 @@
+{
+  "pid": 62,
+  "slug": "unique-paths",
+  "title": "不同路径",
+  "method": "uniquePaths",
+  "mode": "plain",
+  "in_mode": "plain",
+  "out_mode": "plain",
+  "params": [
+    {
+      "name": "m",
+      "type": "integer"
+    },
+    {
+      "name": "n",
+      "type": "integer"
+    }
+  ],
+  "return_type": "integer",
+  "cases": [
+    {
+      "input": [
+        3,
+        7
+      ],
+      "output": 28
+    },
+    {
+      "input": [
+        3,
+        2
+      ],
+      "output": 3
+    }
+  ]
+}
