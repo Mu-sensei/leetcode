@@ -1,0 +1,52 @@
+{
+  "pid": 75,
+  "slug": "sort-colors",
+  "title": "颜色分类",
+  "method": "sortColors",
+  "mode": "plain",
+  "in_mode": "plain",
+  "out_mode": "plain",
+  "params": [
+    {
+      "name": "nums",
+      "type": "integer[]"
+    }
+  ],
+  "return_type": "void",
+  "cases": [
+    {
+      "input": [
+        [
+          2,
+          0,
+          2,
+          1,
+          1,
+          0
+        ]
+      ],
+      "output": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "input": [
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "output": [
+        0,
+        1,
+        2
+      ]
+    }
+  ]
+}
