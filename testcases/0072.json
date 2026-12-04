@@ -1,0 +1,36 @@
+{
+  "pid": 72,
+  "slug": "edit-distance",
+  "title": "编辑距离",
+  "method": "minDistance",
+  "mode": "plain",
+  "in_mode": "plain",
+  "out_mode": "plain",
+  "params": [
+    {
+      "name": "word1",
+      "type": "string"
+    },
+    {
+      "name": "word2",
+      "type": "string"
+    }
+  ],
+  "return_type": "integer",
+  "cases": [
+    {
+      "input": [
+        "horse",
+        "ros"
+      ],
+      "output": 3
+    },
+    {
+      "input": [
+        "intention",
+        "execution"
+      ],
+      "output": 5
+    }
+  ]
+}
