@@ -20,7 +20,7 @@ REPO="/Users/wuziyou/Documents/source/github.com/leetcode-solutions"
 PY="/usr/local/bin/python3"
 LOG="${LOG:-$HOME/Library/Logs/leetcode-daily-commit.log}"
 CACHE="$REPO/tools/.cache"
-LOCK="$CACHE/.dailycommit.lock"
+LOCK="${LOCK:-$CACHE/.dailycommit.lock}"   # 允许环境变量覆盖（便于测试绕过残留锁）
 MARK="$CACHE/last_commit_date"   # 在 .cache 里，已被 .gitignore，不污染仓库
 
 exec >>"$LOG" 2>&1
@@ -63,6 +63,19 @@ git rebase origin/develop >/dev/null 2>&1 || git rebase --abort >/dev/null 2>&1
 
 # add -A：不能只看 git diff --quiet，否则会漏掉新增的未跟踪文件
 git -c core.quotePath=false add -A
+
+# 撤销「假变更」：classify.py 每次重跑都会刷新 WEEKLY_REPORT.md 的「生成时间」，
+# 没做题时这会造成一条只有时间戳变化的空提交。若暂存区除该时间戳行外无实质变化，
+# 就把该文件恢复，避免出现「0 题」的空记录。
+if [ "$(git diff --cached --name-only)" = "WEEKLY_REPORT.md" ]; then
+  meaningful=$(git diff --cached -- WEEKLY_REPORT.md \
+    | grep -E '^[+-]' \
+    | grep -vE '^(\+\+\+|---)' \
+    | grep -vE '^[+-]> 生成时间：' || true)
+  if [ -z "$meaningful" ]; then
+    git checkout HEAD -- WEEKLY_REPORT.md 2>/dev/null && echo "仅生成时间戳变化，已撤销（不产生空提交）"
+  fi
+fi
 
 # 统计本次提交里新增/更新的题解数（真实反映这次同步了哪些题）
 N=$(git -c core.quotePath=false diff --cached --name-only --diff-filter=AM \
