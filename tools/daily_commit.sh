@@ -28,10 +28,19 @@ echo "===== $(date '+%Y-%m-%d %H:%M:%S') 每日提交触发 ====="
 
 TODAY=$(date '+%Y-%m-%d')
 
-# 防重入锁（目录锁，macOS 无 flock；陈旧锁 10 分钟自愈）
+cd "$REPO" || { echo "cd 失败"; exit 1; }
+
+# 幂等：今天已经提交过就跳过（FORCE=1 可绕过）。
+# 这一检查放在锁之前——即使上次异常留下陈旧锁，也不影响「每天只交一次」的判断。
+if [ "${FORCE:-0}" != "1" ] && [ -f "$MARK" ] && [ "$(cat "$MARK")" = "$TODAY" ]; then
+  echo "今天($TODAY)已提交过，跳过。需要强制再提交：FORCE=1 bash tools/daily_commit.sh"
+  exit 0
+fi
+
+# 防重入锁（目录锁，macOS 无 flock；陈旧锁 2 分钟自愈）
 if [ -d "$LOCK" ]; then
   lock_age=$(( $(date +%s) - $(stat -f %m "$LOCK" 2>/dev/null || echo 0) ))
-  if [ "$lock_age" -gt 600 ]; then
+  if [ "$lock_age" -gt 120 ]; then
     rmdir "$LOCK" 2>/dev/null && echo "清理陈旧锁(已存在 ${lock_age}s)"
   fi
 fi
@@ -40,14 +49,6 @@ if ! mkdir "$LOCK" 2>/dev/null; then
   exit 0
 fi
 trap 'rmdir "$LOCK" 2>/dev/null' EXIT
-
-cd "$REPO" || { echo "cd 失败"; exit 1; }
-
-# 幂等：今天已经提交过就跳过（FORCE=1 可绕过）
-if [ "${FORCE:-0}" != "1" ] && [ -f "$MARK" ] && [ "$(cat "$MARK")" = "$TODAY" ]; then
-  echo "今天($TODAY)已提交过，跳过。需要强制再提交：FORCE=1 bash tools/daily_commit.sh"
-  exit 0
-fi
 
 # 拉取远端并变基，避免本地 develop 与远端分叉
 git fetch origin >/dev/null 2>&1
