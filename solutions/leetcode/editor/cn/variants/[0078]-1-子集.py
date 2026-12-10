@@ -5,12 +5,11 @@ class Solution(object):
         :rtype: List[List[int]]
         """
         res = []
-        stack = [(0, [])]
-        while stack:
-            index, path = stack.pop()
+        def dfs(index, path):
             if index == len(nums):
-                res.append(path)
-                continue
-            stack.append((index + 1, path + [nums[index]]))
-            stack.append((index + 1, path))
+                res.append(path[:])
+                return
+            dfs(index + 1, path)
+            dfs(index + 1, path + [nums[index]])
+        dfs(0, [])
         return res
