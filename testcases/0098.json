@@ -1,0 +1,42 @@
+{
+  "pid": 98,
+  "slug": "validate-binary-search-tree",
+  "title": "验证二叉搜索树",
+  "method": "isValidBST",
+  "mode": "treenode",
+  "in_mode": "treenode",
+  "out_mode": "plain",
+  "params": [
+    {
+      "name": "root",
+      "type": "TreeNode"
+    }
+  ],
+  "return_type": "boolean",
+  "cases": [
+    {
+      "input": [
+        [
+          2,
+          1,
+          3
+        ]
+      ],
+      "output": true
+    },
+    {
+      "input": [
+        [
+          5,
+          1,
+          4,
+          null,
+          null,
+          3,
+          6
+        ]
+      ],
+      "output": false
+    }
+  ]
+}

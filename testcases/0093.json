@@ -1,0 +1,47 @@
+{
+  "pid": 93,
+  "slug": "restore-ip-addresses",
+  "title": "复原 IP 地址",
+  "method": "restoreIpAddresses",
+  "mode": "plain",
+  "in_mode": "plain",
+  "out_mode": "plain",
+  "params": [
+    {
+      "name": "s",
+      "type": "string"
+    }
+  ],
+  "return_type": "list<string>",
+  "cases": [
+    {
+      "input": [
+        "25525511135"
+      ],
+      "output": [
+        "255.255.11.135",
+        "255.255.111.35"
+      ]
+    },
+    {
+      "input": [
+        "0000"
+      ],
+      "output": [
+        "0.0.0.0"
+      ]
+    },
+    {
+      "input": [
+        "101023"
+      ],
+      "output": [
+        "1.0.10.23",
+        "1.0.102.3",
+        "10.1.0.23",
+        "10.10.2.3",
+        "101.0.2.3"
+      ]
+    }
+  ]
+}

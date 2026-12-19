@@ -1,0 +1,62 @@
+{
+  "pid": 107,
+  "slug": "binary-tree-level-order-traversal-ii",
+  "title": "二叉树的层序遍历 II",
+  "method": "levelOrderBottom",
+  "mode": "treenode",
+  "in_mode": "treenode",
+  "out_mode": "plain",
+  "params": [
+    {
+      "name": "root",
+      "type": "TreeNode"
+    }
+  ],
+  "return_type": "list<list<integer>>",
+  "cases": [
+    {
+      "input": [
+        [
+          3,
+          9,
+          20,
+          null,
+          null,
+          15,
+          7
+        ]
+      ],
+      "output": [
+        [
+          15,
+          7
+        ],
+        [
+          9,
+          20
+        ],
+        [
+          3
+        ]
+      ]
+    },
+    {
+      "input": [
+        [
+          1
+        ]
+      ],
+      "output": [
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "input": [
+        []
+      ],
+      "output": []
+    }
+  ]
+}

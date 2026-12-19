@@ -1,0 +1,50 @@
+{
+  "pid": 97,
+  "slug": "interleaving-string",
+  "title": "交错字符串",
+  "method": "isInterleave",
+  "mode": "plain",
+  "in_mode": "plain",
+  "out_mode": "plain",
+  "params": [
+    {
+      "name": "s1",
+      "type": "string"
+    },
+    {
+      "name": "s2",
+      "type": "string"
+    },
+    {
+      "name": "s3",
+      "type": "string"
+    }
+  ],
+  "return_type": "boolean",
+  "cases": [
+    {
+      "input": [
+        "aabcc",
+        "dbbca",
+        "aadbbcbcac"
+      ],
+      "output": true
+    },
+    {
+      "input": [
+        "aabcc",
+        "dbbca",
+        "aadbbbaccc"
+      ],
+      "output": false
+    },
+    {
+      "input": [
+        "",
+        "",
+        ""
+      ],
+      "output": true
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "pid": 103,
+  "slug": "binary-tree-zigzag-level-order-traversal",
+  "title": "二叉树的锯齿形层序遍历",
+  "method": "zigzagLevelOrder",
+  "mode": "treenode",
+  "in_mode": "treenode",
+  "out_mode": "plain",
+  "params": [
+    {
+      "name": "root",
+      "type": "TreeNode"
+    }
+  ],
+  "return_type": "list<list<integer>>",
+  "cases": [
+    {
+      "input": [
+        [
+          3,
+          9,
+          20,
+          null,
+          null,
+          15,
+          7
+        ]
+      ],
+      "output": [
+        [
+          3
+        ],
+        [
+          20,
+          9
+        ],
+        [
+          15,
+          7
+        ]
+      ]
+    },
+    {
+      "input": [
+        [
+          1
+        ]
+      ],
+      "output": [
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "input": [
+        []
+      ],
+      "output": []
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "pid": 90,
+  "slug": "subsets-ii",
+  "title": "子集 II",
+  "method": "subsetsWithDup",
+  "mode": "plain",
+  "in_mode": "plain",
+  "out_mode": "plain",
+  "params": [
+    {
+      "name": "nums",
+      "type": "integer[]"
+    }
+  ],
+  "return_type": "list<list<integer>>",
+  "cases": [
+    {
+      "input": [
+        [
+          1,
+          2,
+          2
+        ]
+      ],
+      "output": [
+        [],
+        [
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "input": [
+        [
+          0
+        ]
+      ],
+      "output": [
+        [],
+        [
+          0
+        ]
+      ]
+    }
+  ]
+}

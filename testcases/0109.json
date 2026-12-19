@@ -1,0 +1,43 @@
+{
+  "pid": 109,
+  "slug": "convert-sorted-list-to-binary-search-tree",
+  "title": "有序链表转换二叉搜索树",
+  "method": "sortedListToBST",
+  "mode": "listnode",
+  "in_mode": "listnode",
+  "out_mode": "treenode",
+  "params": [
+    {
+      "name": "head",
+      "type": "ListNode"
+    }
+  ],
+  "return_type": "TreeNode",
+  "cases": [
+    {
+      "input": [
+        [
+          -10,
+          -3,
+          0,
+          5,
+          9
+        ]
+      ],
+      "output": [
+        0,
+        -3,
+        9,
+        -10,
+        null,
+        5
+      ]
+    },
+    {
+      "input": [
+        []
+      ],
+      "output": []
+    }
+  ]
+}

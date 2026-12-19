@@ -1,0 +1,36 @@
+{
+  "pid": 91,
+  "slug": "decode-ways",
+  "title": "解码方法",
+  "method": "numDecodings",
+  "mode": "plain",
+  "in_mode": "plain",
+  "out_mode": "plain",
+  "params": [
+    {
+      "name": "s",
+      "type": "string"
+    }
+  ],
+  "return_type": "integer",
+  "cases": [
+    {
+      "input": [
+        "12"
+      ],
+      "output": 2
+    },
+    {
+      "input": [
+        "226"
+      ],
+      "output": 3
+    },
+    {
+      "input": [
+        "06"
+      ],
+      "output": 0
+    }
+  ]
+}
