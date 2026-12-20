@@ -1,0 +1,40 @@
+{
+  "pid": 129,
+  "slug": "sum-root-to-leaf-numbers",
+  "title": "求根节点到叶节点数字之和",
+  "method": "sumNumbers",
+  "mode": "treenode",
+  "in_mode": "treenode",
+  "out_mode": "plain",
+  "params": [
+    {
+      "name": "root",
+      "type": "TreeNode"
+    }
+  ],
+  "return_type": "integer",
+  "cases": [
+    {
+      "input": [
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "output": 25
+    },
+    {
+      "input": [
+        [
+          4,
+          9,
+          0,
+          5,
+          1
+        ]
+      ],
+      "output": 1026
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "pid": 130,
+  "slug": "surrounded-regions",
+  "title": "被围绕的区域",
+  "method": "solve",
+  "mode": "plain",
+  "in_mode": "plain",
+  "out_mode": "plain",
+  "params": [
+    {
+      "name": "board",
+      "type": "character[][]"
+    }
+  ],
+  "return_type": "void",
+  "cases": [
+    {
+      "input": [
+        [
+          [
+            "X",
+            "X",
+            "X",
+            "X"
+          ],
+          [
+            "X",
+            "O",
+            "O",
+            "X"
+          ],
+          [
+            "X",
+            "X",
+            "O",
+            "X"
+          ],
+          [
+            "X",
+            "O",
+            "X",
+            "X"
+          ]
+        ]
+      ],
+      "output": [
+        [
+          "X",
+          "X",
+          "X",
+          "X"
+        ],
+        [
+          "X",
+          "X",
+          "X",
+          "X"
+        ],
+        [
+          "X",
+          "X",
+          "X",
+          "X"
+        ],
+        [
+          "X",
+          "O",
+          "X",
+          "X"
+        ]
+      ]
+    },
+    {
+      "input": [
+        [
+          [
+            "X"
+          ]
+        ]
+      ],
+      "output": [
+        [
+          "X"
+        ]
+      ]
+    }
+  ]
+}

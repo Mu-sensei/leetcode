@@ -1,0 +1,38 @@
+{
+  "pid": 117,
+  "slug": "populating-next-right-pointers-in-each-node-ii",
+  "title": "填充每个节点的下一个右侧节点指针 II",
+  "method": "connect",
+  "mode": "treenode",
+  "in_mode": "treenode",
+  "out_mode": "treenode",
+  "params": [
+    {
+      "name": "root",
+      "type": "TreeNode"
+    }
+  ],
+  "return_type": "TreeNode",
+  "cases": [
+    {
+      "input": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          null,
+          7
+        ]
+      ],
+      "output": "[1,#,2,3,#,4,5,7,#]"
+    },
+    {
+      "input": [
+        []
+      ],
+      "output": []
+    }
+  ]
+}

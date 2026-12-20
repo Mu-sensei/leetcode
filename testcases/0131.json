@@ -1,0 +1,44 @@
+{
+  "pid": 131,
+  "slug": "palindrome-partitioning",
+  "title": "分割回文串",
+  "method": "partition",
+  "mode": "plain",
+  "in_mode": "plain",
+  "out_mode": "plain",
+  "params": [
+    {
+      "name": "s",
+      "type": "string"
+    }
+  ],
+  "return_type": "list<list<string>>",
+  "cases": [
+    {
+      "input": [
+        "aab"
+      ],
+      "output": [
+        [
+          "a",
+          "a",
+          "b"
+        ],
+        [
+          "aa",
+          "b"
+        ]
+      ]
+    },
+    {
+      "input": [
+        "a"
+      ],
+      "output": [
+        [
+          "a"
+        ]
+      ]
+    }
+  ]
+}

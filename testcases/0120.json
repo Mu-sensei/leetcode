@@ -1,0 +1,53 @@
+{
+  "pid": 120,
+  "slug": "triangle",
+  "title": "三角形最小路径和",
+  "method": "minimumTotal",
+  "mode": "plain",
+  "in_mode": "plain",
+  "out_mode": "plain",
+  "params": [
+    {
+      "name": "triangle",
+      "type": "list<list<integer>>"
+    }
+  ],
+  "return_type": "integer",
+  "cases": [
+    {
+      "input": [
+        [
+          [
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            6,
+            5,
+            7
+          ],
+          [
+            4,
+            1,
+            8,
+            3
+          ]
+        ]
+      ],
+      "output": 11
+    },
+    {
+      "input": [
+        [
+          [
+            -10
+          ]
+        ]
+      ],
+      "output": -10
+    }
+  ]
+}
