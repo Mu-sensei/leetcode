@@ -1,0 +1,53 @@
+{
+  "pid": 142,
+  "slug": "linked-list-cycle-ii",
+  "title": "环形链表 II",
+  "method": "detectCycle",
+  "mode": "listnode",
+  "in_mode": "listnode",
+  "out_mode": "listnode",
+  "params": [
+    {
+      "name": "head",
+      "type": "ListNode"
+    },
+    {
+      "name": "pos",
+      "type": "integer"
+    }
+  ],
+  "return_type": "ListNode",
+  "cases": [
+    {
+      "input": [
+        [
+          3,
+          2,
+          0,
+          -4
+        ],
+        1
+      ],
+      "output": "tail connects to node index 1"
+    },
+    {
+      "input": [
+        [
+          1,
+          2
+        ],
+        0
+      ],
+      "output": "tail connects to node index 0"
+    },
+    {
+      "input": [
+        [
+          1
+        ],
+        -1
+      ],
+      "output": "no cycle"
+    }
+  ]
+}

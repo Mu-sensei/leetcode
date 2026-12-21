@@ -1,0 +1,56 @@
+{
+  "pid": 134,
+  "slug": "gas-station",
+  "title": "加油站",
+  "method": "canCompleteCircuit",
+  "mode": "plain",
+  "in_mode": "plain",
+  "out_mode": "plain",
+  "params": [
+    {
+      "name": "gas",
+      "type": "integer[]"
+    },
+    {
+      "name": "cost",
+      "type": "integer[]"
+    }
+  ],
+  "return_type": "integer",
+  "cases": [
+    {
+      "input": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          5,
+          1,
+          2
+        ]
+      ],
+      "output": 3
+    },
+    {
+      "input": [
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          3
+        ]
+      ],
+      "output": -1
+    }
+  ]
+}

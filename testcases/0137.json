@@ -1,0 +1,43 @@
+{
+  "pid": 137,
+  "slug": "single-number-ii",
+  "title": "只出现一次的数字 II",
+  "method": "singleNumber",
+  "mode": "plain",
+  "in_mode": "plain",
+  "out_mode": "plain",
+  "params": [
+    {
+      "name": "nums",
+      "type": "integer[]"
+    }
+  ],
+  "return_type": "integer",
+  "cases": [
+    {
+      "input": [
+        [
+          2,
+          2,
+          3,
+          2
+        ]
+      ],
+      "output": 3
+    },
+    {
+      "input": [
+        [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          99
+        ]
+      ],
+      "output": 99
+    }
+  ]
+}

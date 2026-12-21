@@ -1,0 +1,52 @@
+{
+  "pid": 143,
+  "slug": "reorder-list",
+  "title": "重排链表",
+  "method": "reorderList",
+  "mode": "listnode",
+  "in_mode": "listnode",
+  "out_mode": "plain",
+  "params": [
+    {
+      "name": "head",
+      "type": "ListNode"
+    }
+  ],
+  "return_type": "void",
+  "cases": [
+    {
+      "input": [
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "output": [
+        1,
+        4,
+        2,
+        3
+      ]
+    },
+    {
+      "input": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "output": [
+        1,
+        5,
+        2,
+        4,
+        3
+      ]
+    }
+  ]
+}

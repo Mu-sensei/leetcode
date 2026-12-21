@@ -1,0 +1,86 @@
+{
+  "pid": 146,
+  "slug": "lru-cache",
+  "title": "LRU 缓存",
+  "method": "",
+  "mode": "design",
+  "in_mode": "plain",
+  "out_mode": "plain",
+  "params": [
+    {
+      "name": "inputs",
+      "type": "integer[]"
+    },
+    {
+      "name": "inputs",
+      "type": "integer[]"
+    }
+  ],
+  "return_type": "list<String>",
+  "cases": [
+    {
+      "input": [
+        [
+          "LRUCache",
+          "put",
+          "put",
+          "get",
+          "put",
+          "get",
+          "put",
+          "get",
+          "get",
+          "get"
+        ],
+        [
+          [
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            2
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            1
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ]
+        ]
+      ],
+      "output": [
+        null,
+        null,
+        null,
+        1,
+        null,
+        -1,
+        null,
+        -1,
+        3,
+        4
+      ]
+    }
+  ]
+}
